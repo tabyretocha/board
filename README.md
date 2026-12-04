@@ -1,64 +1,66 @@
-# Доска
+# Threads Board
 
-Бесконечная доска с блоками и «нитями» между ними, как Freeform или Obsidian Canvas.
-Один файл, без установки и без интернета: просто открой `index.html` в браузере.
+**An infinite board with blocks and threads between them** — in the spirit of Freeform and Obsidian Canvas.
+One HTML file, no install, no accounts, works offline.
 
-## Что умеет
+*[Читать на русском](README.ru.md)*
 
-- **Блоки:** текст, код (с подсветкой), список дел, картинки, GIF и видео (mp4)
-- **Нити** между блоками: тяни от точки на краю блока к другому блоку
-- **Папки** на доске: у каждой своя внутренняя доска, открывается двойным кликом
-  с плавной анимацией; на самой папке видна миниатюра содержимого
-- **Правая кнопка мыши** — главное меню (создать блок, заготовка кода, дублировать и т.д.)
-- **Перетаскивание файлов** в окно: картинки, видео, код, текст
-- Боковая панель с досками и папками досок
-- **Настройки** (⚙ внизу слева): темы, фон (точки, сетка, линии, своя картинка с затемнением),
-  быстрые заготовки кода, копия данных в файл
-- Интерфейс на русском и английском (⚙ → Language; по умолчанию английский)
-- Всё сохраняется автоматически в браузере
+## Features
 
-## Запуск
+- **Blocks:** text, code (syntax highlighting), to-do lists, images, GIFs and mp4 videos
+- **Threads:** drag from the dot on a block's edge to another block to connect them
+- **Folders with their own boards:** double-click a folder to zoom into its inner board
+  (smooth animation, breadcrumb path to go back). The folder itself shows a live thumbnail
+  of what is inside. Folders can be nested
+- **Right-click menu** for everything: create blocks, code snippets, duplicate, move to a folder, delete
+- **Drag & drop** files onto the board: images, GIFs, videos, source code and text files
+- **Sidebar** with boards grouped into folders
+- **Settings** (⚙, bottom left): themes (system, dark, light, midnight, forest, sunset),
+  background style (dots, grid, lines, plain), custom background color and accent color,
+  **your own background image** with dimming and blur, editable code snippets, English / Russian UI
+- **Automatic saving** in your browser, plus a one-click backup to a file
 
-Самый простой способ: открыть `index.html` двойным кликом.
+## Quick start
 
-Как отдельное приложение на Linux (Arch / CachyOS):
+**Just open it:** download `index.html` and open it in any modern browser.
+
+**As a website:** enable GitHub Pages (`Settings → Pages → Branch: main`) and the board
+will be available at `https://<your-name>.github.io/<repo-name>/`.
+
+**As a desktop app on Linux (Arch / CachyOS):**
 
 ```bash
 bash install.sh
 ```
 
-Скрипт добавит «Доску» в меню запуска. Нужен Chromium или Firefox.
-Окно открывается без вкладок и адресной строки.
+The script adds *Threads Board* to your app launcher. It opens in its own window
+without tabs or an address bar. Chromium is used if installed, otherwise Firefox.
 
-## Управление
+## Controls
 
-| Действие | Как |
+| Action | How |
 |---|---|
-| Создать блок | ПКМ по пустому месту или двойной клик |
-| Протянуть нить | потянуть за точку на краю блока |
-| Открыть папку | двойной клик по папке |
-| Выйти из папки | клик по пути сверху («Доска › Папка») |
-| Масштаб | колесо мыши |
-| Двигать доску | тянуть за пустое место |
-| Удалить | Delete или ПКМ → Удалить |
+| Create a block | Right-click on empty space (or double-click) |
+| Connect blocks | Drag from the dot on a block's edge to another block |
+| Create a block and connect it | Drag a thread and release on empty space |
+| Open a folder | Double-click it |
+| Go back | Click a level in the path at the top right |
+| Zoom | Mouse wheel |
+| Pan | Drag the empty background |
+| Move a block | Drag its header (a folder moves together with its branches) |
+| Delete | `Delete` key, or right-click → Delete |
+| Insert a code snippet | Right-click → Code snippet… |
 
-## Где хранятся данные
+## Your data
 
-Данные лежат в хранилище браузера на твоём компьютере, а не в этом репозитории.
-Сделать копию: ⚙ → «Копия в файл». Восстановить: ⚙ → «Загрузить из файла».
+Everything is stored locally in your browser (local storage and IndexedDB for images and videos).
+Nothing is uploaded anywhere: the app makes no network requests and has no tracking.
 
----
+- Back up: `⚙ → Backup to file` (images and videos are included)
+- Restore: `⚙ → Load from file`
+- Boards live in the browser profile, so they are tied to the browser/app you use.
+  Opening the same page in another browser starts with an empty board.
 
-# Board (English)
+## Credits
 
-An infinite board with blocks and "threads" between them, like Freeform or Obsidian Canvas.
-A single file, no install, works offline: just open `index.html` in a browser.
-
-**Features:** text, code (with highlighting), to-do lists, images, GIFs and mp4 videos;
-threads between blocks; folders that open into their own inner board (double-click)
-with a live thumbnail of the contents; right-click menu; drag & drop files;
-themes, custom background image with dimming, code snippets; automatic saving in the browser
-and backup to a file (⚙ → Backup to file). The interface is in English by default and also available in Russian
-(⚙ → Language).
-
-**Run as an app on Linux (Arch / CachyOS):** `bash install.sh` (needs Chromium or Firefox).
+Built with the help of [Claude](https://claude.ai) by Anthropic.
